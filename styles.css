@@ -1,0 +1,47 @@
+:root {
+    --bg-main: #0B132B; /* El fondo azul oscuro exacto de tu imagen */
+    --text-accent: #00A8CC; /* El azul turquesa brillante de 'Zeroblanqueo' */
+    --bg-card: #1C2541; /* Un azul intermedio para los páneles y tarjetas */
+    --text-primary: #FFFFFF;
+    --text-secondary: #00A8CC; /* Subtítulo turquesa de la imagen */
+    --text-dark: #000000; /* Letras negras solicitadas */
+    --border-color: #3A506B;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+body { background-color: var(--bg-main); color: var(--text-primary); display: flex; height: 100vh; overflow: hidden; }
+
+/* MENÚ LATERAL ESTILO ZEROBLANQUEO */
+.sidebar { width: 280px; background-color: var(--bg-card); border-right: 1px solid var(--border-color); padding: 25px 15px; display: flex; flex-direction: column; justify-content: space-between; }
+.logo-area h1 { color: var(--text-accent); font-size: 26px; font-weight: 800; cursor: pointer; letter-spacing: -0.5px; }
+.tagline { color: var(--text-secondary); font-size: 11px; margin-top: 5px; font-style: italic; font-weight: 500; }
+.nav-links { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-top: 25px; }
+
+.nav-link-btn { width: 100%; display: block; background: transparent; border: none; color: #94A3B8; padding: 12px 14px; text-align: left; font-size: 14px; font-weight: 600; border-radius: 6px; cursor: pointer; text-decoration: none; transition: all 0.2s; }
+.nav-link-btn:hover, .nav-link-btn.active { background-color: var(--bg-main); color: var(--text-primary); border-left: 4px solid var(--text-accent); }
+
+/* CONTENIDO PRINCIPAL */
+.main-content { flex: 1; padding: 35px; overflow-y: auto; }
+.header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color); padding-bottom: 15px; margin-bottom: 25px; }
+.header h2 { color: var(--text-primary); font-size: 24px; font-weight: 700; }
+.header p { color: #94A3B8; font-size: 14px; margin-top: 4px; }
+.badge { background: rgba(0, 168, 204, 0.15); color: var(--text-accent); padding: 6px 14px; border-radius: 20px; font-weight: bold; font-size: 12px; border: 1px solid var(--text-accent); }
+
+/* COMPONENTES DE VISTA */
+.stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-bottom: 20px; }
+.card { background: var(--bg-card); padding: 20px; border-radius: 10px; border: 1px solid var(--border-color); }
+.card h3 { font-size: 11px; color: #94A3B8; margin-bottom: 6px; text-transform: uppercase; }
+.card p { font-size: 24px; font-weight: bold; }
+
+/* CONTENEDOR DIV PARA ENLACES DE GOOGLE */
+.image-container { width: 100%; height: 380px; background: #0B132B; border: 2px dashed var(--text-accent); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-top: 15px; overflow: hidden; }
+.image-container img { width: 100%; height: 100%; object-fit: cover; }
+
+/* ENFOQUE DE BOTONES CON LETRA NEGRA SOLICITADA */
+.action-btn { background: var(--text-accent); color: var(--text-dark); border: none; padding: 12px 24px; font-size: 14px; font-weight: bold; border-radius: 6px; cursor: pointer; margin-top: 10px; transition: transform 0.2s; }
+.action-btn:hover { transform: scale(1.02); }
+
+/* ESTILO PANTALLAS EN DESARROLLO */
+.dev-mode { display: flex; flex-direction: column; justify-content: center; align-items: center; height: 70vh; background-color: #000000; color: #FFFFFF; border-radius: 12px; border: 1px solid #FF3333; text-align: center; }
+.dev-title { font-size: 36px; font-weight: bold; color: #FF3333; margin-bottom: 12px; }
+.dev-subtitle { font-size: 20px; color: #94A3B8; font-style: italic; font-weight: 500; }

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Zeroblanqueo</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .dashboard-intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px; }
+        .info-box { background: var(--bg-card); border: 1px solid var(--border-color); padding: 30px; border-radius: 12px; }
+        .info-box h3 { color: var(--text-accent); font-size: 20px; margin-bottom: 12px; font-weight: 700; }
+        .info-box p { color: #E2E8F0; font-size: 16px; line-height: 1.6; }
+
+        .top-navbar { display: flex; justify-content: space-between; align-items: center; background: #070B19; padding: 15px 30px; border-bottom: 1px solid var(--border-color); width: 100%; position: sticky; top: 0; z-index: 100; }
+        .top-logo { font-size: 22px; font-weight: 800; color: var(--text-accent); text-decoration: none; }
+        .top-menu { display: flex; gap: 20px; }
+        .top-menu-btn { color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600; padding: 8px 16px; border-radius: 6px; background: rgba(0, 168, 204, 0.1); border: 1px solid rgba(0, 168, 204, 0.3); transition: all 0.2s; }
+        .top-menu-btn:hover { background: var(--text-accent); color: #000000; font-weight: 700; }
+
+        .feed-section { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; padding: 35px; margin-top: 30px; }
+        .feed-section h3 { color: var(--text-accent); font-size: 22px; margin-bottom: 25px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px; }
+        .feed-container { display: flex; flex-direction: column; gap: 20px; }
+        .feed-item { background: var(--bg-main); border-left: 6px solid var(--text-accent); padding: 25px; border-radius: 0 10px 10px 0; display: flex; flex-direction: column; gap: 12px; }
+        .feed-item-header { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+        .feed-text { font-size: 15px; color: #E2E8F0; line-height: 1.6; }
+        .feed-text strong { color: var(--text-accent); font-size: 16px; display: block; margin-bottom: 6px; }
+        .feed-status { background: #000000; color: #FFFFFF; font-size: 12px; font-weight: bold; padding: 6px 12px; border-radius: 4px; border: 1px solid var(--border-color); text-transform: uppercase; white-space: nowrap; }
+
+        .hamburger-btn { background: var(--bg-card); border: 1px solid var(--border-color); color: var(--text-accent); font-size: 20px; padding: 8px 12px; border-radius: 6px; cursor: pointer; margin-right: 15px; display: flex; align-items: center; justify-content: center; }
+        .hamburger-btn:hover { background: var(--border-color); }
+
+        .image-container { width: 100%; height: auto; background: #0B132B; border: 2px dashed var(--text-accent); border-radius: 10px; margin-top: 15px; overflow: hidden; display: block; }
+        .image-container img { width: 100%; height: auto; display: block; object-fit: contain; }
+
+        .footer-corporate { background: #070B19; border-top: 1px solid var(--border-color); padding: 30px; margin-top: 50px; text-align: center; font-size: 13px; color: #64748B; line-height: 1.6; }
+        .footer-corporate strong { color: var(--text-accent); }
+
+        body { display: block; overflow-x: hidden; }
+        .app-layout { display: flex; height: calc(100vh - 69px); overflow: hidden; }
+        body.sidebar-hidden .sidebar { display: none !important; }
+    </style>
+</head>
+
+<body>
+
+    <header class="top-navbar">
+        <a href="dashboard.html" class="top-logo">ZeroBlanqueo</a>
+
+        <nav class="top-menu">
+            <a href="quienessomos.html" class="top-menu-btn">¿Quiénes Somos?</a>
+            <a href="quienessomos.html" class="top-menu-btn">Nuestra Trayectoria</a>
+            <a href="quienessomos.html" class="top-menu-btn">¿Por qué nos necesitas?</a>
+            <a href="quienessomos.html" class="top-menu-btn">Contáctanos</a>
+        </nav>
+    </header>
+
+    <div class="app-layout">
+
+        <div class="sidebar" id="sidebarMenu">
+            <div>
+                <h1 onclick="window.location.href='dashboard.html'">Zeroblanqueo</h1>
+
+                <div class="tagline">"La mejor solución a un Click"."</div>
+
+                <nav class="nav-links">
+                    <a href="vistas/vista1.html" class="nav-link-btn">🔗 Conciliación Wallet</a>
+                    <a href="vistas/vista2.html" class="nav-link-btn">🏦 API de Exchanges</a>
+                    <a href="vistas/vista3.html" class="nav-link-btn">📈 Análisis de PnL</a>
+                    <a href="vistas/vista4.html" class="nav-link-btn">📄 Reporte DIAN 210</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="main-content">
+
+            <div class="header">
+                <div style="display: flex; align-items: center;">
+                    <button class="hamburger-btn" onclick="toggleSidebar()">☰</button>
+                <div style="text-align:center; width:100%;">
+
+    <h2 style="margin-bottom:8px;"> 
+    
+        DIGITAL ASSETS & CRYPTOCURRENCY
+    </h2>
+
+    <h2 style="
+       color:#caa982;
+        font-size: 28px;
+        letter-spacing: 1px;
+        margin-bottom:10px;
+    ">
+        COMPLIANCE NORMATIVO
+        
+    </h2>
+
+        <h2 style="
+        color: var(--text-accent);
+        font-size: 28px;
+        letter-spacing: 1px;
+        margin-bottom:10px;
+    ">
+        POWERED BY STELLAR.
+        
+    </h2>
+<br><br>
+
+    <p style="
+        font-size:16px;
+        color:#caa982;
+        line-height:1.7;
+    ">
+        Solución inteligente para cumplimiento tributario y normativo orientado al ecosistema blockchain, activos digitales y trazabilidad financiera.
+    </p>
+    <P>la solución mas simple y completa al alcance de tus manos</P>
+
+
+                <div class="image-container">
+
+    <video 
+        autoplay 
+        muted 
+        loop 
+        playsinline
+        style="
+            width:100%;
+            height:auto;
+            display:block;
+            border-radius:10px;
+            object-fit:cover;
+        ">
+
+        <source src="https://www.shutterstock.com/shutterstock/videos/3808395051/preview/stock-footage-digit-rain-initiating-multicolored-waveform-aligning-on-glowing-dot-baseline-depicting-peak-numbers.mp4" type="video/mp4">
+
+    </video>
+
+    </div>
+
+
+
+
+
+            <div class="dashboard-intro-grid">
+                <div class="info-box">
+                    <h3>¿Qué es Zeroblanqueo?</h3>
+                    <p>Es un software inteligente diseñado para solucionar el caos operativo y mitigar el riesgo legal en Colombia. Permite a las personas naturales e inversores unificar movimientos multibilletera de forma simple y transparente ante los entes reguladores.</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>¿Qué hace por la DIAN y los Usuarios?</h3>
+                    <p>Captura y procesa transacciones dispersas en minutos para generar reportes automatizados y cálculos de costo base listos para liquidar y pagar el Formulario 210. Le otorga total <strong>seguridad jurídica</strong> al usuario y transparencia absoluta a la fiscalización estatal.</p>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="card">
+                    <h3>Balance Consolidado</h3>
+                    <p>$44,200 USD</p>
+                </div>
+
+                <div class="card">
+                    <h3>Costo Base Procesado</h3>
+                    <p style="color: var(--text-accent);">$31,500 USD</p>
+                </div>
+
+                <div class="card">
+                    <h3>Libro Mayor Inmutable</h3>
+                    <p style="color: #8AC926; font-size: 15px; margin-top: 8px;">Anclado a Stellar Net</p>
+                </div>
+            </div>
+
+
+
+             <div class="image-container">
+                <img src="https://www.criptonoticias.com/wp-content/uploads/2017/02/DTCC-pruebas-blockchain-compensacion-y-recompra-750x375.jpg" alt="GráficO Blockchain">
+            </div>
+            <div class="feed-section">
+                <h3>Monitoreo de Infraestructura y Cumplimiento</h3>
+
+                <div class="feed-container">
+
+                    <div class="feed-item">
+                        <div class="feed-item-header">
+                            <div class="feed-text">
+                                <strong>1. Fiscalización Avanzada de Activos (Mapeo Nacional)</strong>
+                                Actualmente procesamos y cruzamos de forma algorítmica los volúmenes de transacciones nacionales. Esto responde directamente a las nuevas exigencias de la DIAN y la adopción estricta del Marco de Informes sobre Criptoactivos (CARF) de la OCDE en Colombia. El sistema previene de manera activa la evasión fiscal involuntaria por desconocimiento de las complejas normativas impositivas locales.
+                            </div>
+                            <div class="feed-status">DIAN PROTOCOL</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="feed-section">
+
+                <h3>Pruebas de Concepto e Infraestructura Institucional</h3>
+
+                <p style="font-size:16px; color:#94A3B8; line-height:1.8; margin-bottom:25px;">
+                    El ecosistema de activos digitales y blockchain ya no corresponde únicamente a entornos experimentales o comunidades tecnológicas independientes. Actualmente múltiples entidades financieras, bancos centrales, fondos institucionales, procesadores de pagos y organismos internacionales desarrollan pruebas de concepto, pilotos regulatorios, sistemas de tokenización y nuevas infraestructuras financieras digitales basadas en tecnología blockchain.
+                </p>
+
+                <div style="display:grid; grid-template-columns: repeat(2, 1fr); gap:20px;">
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://cloudfront-us-east-1.images.arcpublishing.com/morningstar/GY67RVPOPVELBBNGJ2MUKUL3KY.png"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>BlackRock</h3>
+                        <p style="color:#94A3B8;">Tokenización y ETFs digitales.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://elordenmundial.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2023/11/que-es-banco-central-europeo.png.webp"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>BCE</h3>
+                        <p style="color:#94A3B8;">Euro digital y pagos europeos.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://molfx.com/wp-content/uploads/2016/06/bank-of-japan-logo.jpg"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>BoJ</h3>
+                        <p style="color:#94A3B8;">CBDC y pruebas blockchain.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://i0.wp.com/atlas21.com/wp-content/uploads/2025/06/BIS-Crypto-Flawed-1.webp?w=800&ssl=1"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>BIS</h3>
+                        <p style="color:#94A3B8;">Coordinación financiera global.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://elordenmundial.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/05/Que-es-la-Reserva-Federal-estadounidense.png.webp"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>Federal Reserve</h3>
+                        <p style="color:#94A3B8;">Infraestructura financiera digital.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://facturama.mx/blog/wp-content/uploads/2022/09/fmi-fondo-monetario-internacional-que-es-750x375.webp"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>IMF</h3>
+                        <p style="color:#94A3B8;">Regulación y estabilidad monetaria.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/J_P_Morgan_Logo_2008_1.svg"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>JPMorgan</h3>
+                        <p style="color:#94A3B8;">JPM Coin y pagos tokenizados.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://1000marcas.net/wp-content/uploads/2019/12/VISA-Logo-500x281.png"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>Visa</h3>
+                        <p style="color:#94A3B8;">Integración blockchain y stablecoins.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>Mastercard</h3>
+                        <p style="color:#94A3B8;">Redes digitales interoperables.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://static.dw.com/image/60916006_1004.webp"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>SWIFT</h3>
+                        <p style="color:#94A3B8;">Interoperabilidad financiera global.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/Goldman_Sachs.svg"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>Goldman Sachs</h3>
+                        <p style="color:#94A3B8;">Tokenización institucional.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/HSBC_logo_%282018%29.svg"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>HSBC</h3>
+                        <p style="color:#94A3B8;">Infraestructura DLT bancaria.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://img.lalr.co/cms/2024/06/17174608/pleito-Santander-90.jpg?w=960"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>Santander</h3>
+                        <p style="color:#94A3B8;">Transferencias blockchain.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Citi.svg"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>Citi</h3>
+                        <p style="color:#94A3B8;">Servicios financieros digitales.</p>
+                    </div>
+
+
+
+
+
+
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://www.shutterstock.com/image-photo/dtcc-depository-trust-clearing-corporation-600w-2333104729.jpg"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>DTCC</h3>
+                        <p style="color:#94A3B8;">Liquidación tokenizada institucional.</p>
+                    </div>
+
+                
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://www.pymnts.com/wp-content/uploads/2024/02/OCC-bank-FinTech.jpg?w=768"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>OCC</h3>
+                        <p style="color:#94A3B8;">Supervisión bancaria digital.</p>
+                    </div>
+
+
+
+
+
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/NASDAQ_Logo.svg"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>NASDAQ</h3>
+                        <p style="color:#94A3B8;">Mercados tokenizados.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>Microsoft</h3>
+                        <p style="color:#94A3B8;">Infraestructura cloud blockchain.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>IBM</h3>
+                        <p style="color:#94A3B8;">Soluciones empresariales DLT.</p>
+                    </div>
+
+                    <div class="card" style="text-align:center; padding:35px;">
+                        <img src="https://img1.s3wfg.com/web/img/images_uploaded/e/f/ep_logo_de_la_empresa_fintech_circle_creadora_de_la_stablecoin_usdc.jpg"
+                             style="height:70px; width:100%; object-fit:contain; margin-bottom:20px;">
+                        <h3>Circle</h3>
+                        <p style="color:#94A3B8;">Stablecoins e infraestructura USDC.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+    <div class="image-container">
+
+    <video 
+        autoplay 
+        muted 
+        loop 
+        playsinline
+        style="
+            width:100%;
+            height:auto;
+            display:block;
+            border-radius:10px;
+            object-fit:cover;
+        ">
+
+        <source src="https://www.shutterstock.com/shutterstock/videos/3964904953/preview/stock-footage-close-view-of-a-screen-displaying-stocks-and-bitcoin-information-including-dynamic-prices-graphs.mp4" type="video/mp4">
+
+    </video>
+
+    </div>
+
+
+
+            <footer class="footer-corporate">
+                <strong>ZeroBlanqueo</strong><br>
+                Plataforma académica y demostrativa para organización, trazabilidad y análisis fiscal de operaciones con activos digitales.
+            </footer>
+
+        </div>
+
+    </div>
+
+
+
+    
+
+    <script>
+        function toggleSidebar() {
+            document.body.classList.toggle("sidebar-hidden");
+        }
+    </script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Zeroblanqueo - API de Exchanges</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div>
+
+            <h1 onclick="window.location.href='../dashboard.html'">
+                Zeroblanqueo
+            </h1>
+
+            <div class="tagline">
+                "Amigos del ecosistema cripto y las leyes."
+            </div>
+
+            <nav class="nav-links">
+
+                <a href="../dashboard.html" class="nav-link-btn">
+                    📊 Dashboard General
+                </a>
+
+                <a href="vista1.html" class="nav-link-btn">
+                    🔗 Conciliación Wallet
+                </a>
+
+                <a href="vista2.html" class="nav-link-btn active">
+                    🏦 API de Exchanges
+                </a>
+
+                <a href="vista3.html" class="nav-link-btn">
+                    📈 Análisis de PnL
+                </a>
+
+                <a href="vista4.html" class="nav-link-btn">
+                    📄 Reporte DIAN 210
+                </a>
+
+                <a href="vista5.html" class="nav-link-btn">
+                    🛡️ Auditoría Stellar
+                </a>
+
+            </nav>
+
+        </div>
+    </div>
+
+    <div class="main-content">
+
+        <!-- HEADER -->
+
+        <div class="header">
+
+            <div>
+                <h2>Integración API de Exchanges</h2>
+
+                <p>
+                    Conexión segura con exchanges locales e internacionales para consolidar operaciones cripto.
+                </p>
+            </div>
+
+            <div class="badge">
+                ● API SEGURA
+            </div>
+
+        </div>
+
+        <!-- INTRO -->
+
+        <div class="card">
+
+            <h3>Conexiones Bancarias y Cripto</h3>
+
+            <p style="font-size:16px; margin-top:8px; color:#94A3B8; line-height:1.7;">
+
+                Este módulo permite centralizar información proveniente de exchanges centralizados y billeteras digitales mediante integración API y lectura blockchain.
+
+                El sistema importa automáticamente historial de compras, ventas, depósitos, retiros, conversiones, staking, trading y movimientos relevantes para consolidar una base documental útil para conciliación patrimonial, análisis tributario y soporte contable.
+
+            </p>
+
+        </div>
+
+        <!-- EXCHANGES -->
+
+        <div class="card">
+
+            <h3>Exchanges compatibles</h3>
+
+            <p style="font-size:15px; margin-top:6px; color:#94A3B8;">
+                Integración visual y operativa con plataformas globales de intercambio de activos digitales.
+            </p>
+
+            <div style="display:grid; grid-template-columns: repeat(2, 1fr); gap:18px; margin-top:22px;">
+
+                <!-- BINANCE -->
+
+                <a href="https://www.binance.com/"
+                   target="_blank"
+                   style="text-decoration:none; color:white;">
+
+                    <div style="background:#0B132B; border:1px solid #1E293B; border-radius:14px; padding:22px;">
+
+                        <div style="display:flex; align-items:center; gap:18px;">
+
+                            <img
+                                src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/binance.svg"
+                                style="width:55px; height:55px; object-fit:contain; filter: invert(73%) sepia(98%) saturate(749%) hue-rotate(359deg);">
+
+                            <div>
+                                <h3>Binance</h3>
+
+                                <p style="color:#94A3B8; margin-top:5px;">
+                                    Órdenes, balances y depósitos.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </a>
+
+                <!-- COINBASE -->
+
+                <a href="https://www.coinbase.com/"
+                   target="_blank"
+                   style="text-decoration:none; color:white;">
+
+                    <div style="background:#0B132B; border:1px solid #1E293B; border-radius:14px; padding:22px;">
+
+                        <div style="display:flex; align-items:center; gap:18px;">
+
+                            <img
+                                src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/coinbase.svg"
+                                style="width:55px; height:55px; object-fit:contain; filter: invert(55%) sepia(95%) saturate(1746%) hue-rotate(203deg);">
+
+                            <div>
+                                <h3>Coinbase</h3>
+
+                                <p style="color:#94A3B8; margin-top:5px;">
+                                    Integración fiat y operaciones spot.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </a>
+
+                <!-- KRAKEN -->
+
+                <a href="https://www.kraken.com/"
+                   target="_blank"
+                   style="text-decoration:none; color:white;">
+
+                    <div style="background:#0B132B; border:1px solid #1E293B; border-radius:14px; padding:22px;">
+
+                        <div style="display:flex; align-items:center; gap:18px;">
+
+                            <img
+                                src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/kraken.svg"
+                                style="width:55px; height:55px; object-fit:contain; filter: invert(38%) sepia(88%) saturate(747%) hue-rotate(241deg);">
+
+                            <div>
+                                <h3>Kraken</h3>
+
+                                <p style="color:#94A3B8; margin-top:5px;">
+                                    Trading y transferencias.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </a>
+
+                <!-- BYBIT -->
+
+                <a href="https://www.bybit.com/"
+                   target="_blank"
+                   style="text-decoration:none; color:white;">
+
+                    <div style="background:#0B132B; border:1px solid #1E293B; border-radius:14px; padding:22px;">
+
+                        <div style="display:flex; align-items:center; gap:18px;">
+
+                            <img
+                                src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/bybit.svg"
+                                style="width:55px; height:55px; object-fit:contain; filter: invert(72%) sepia(94%) saturate(510%) hue-rotate(357deg);">
+
+                            <div>
+                                <h3>Bybit</h3>
+
+                                <p style="color:#94A3B8; margin-top:5px;">
+                                    Trading avanzado y derivados.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- BILLETERAS -->
+
+        <div class="card">
+
+            <h3>Billeteras compatibles</h3>
+
+            <p style="font-size:15px; margin-top:6px; color:#94A3B8;">
+                Compatibilidad con wallets descentralizadas y almacenamiento seguro.
+            </p>
+
+            <div style="display:grid; grid-template-columns: repeat(2, 1fr); gap:18px; margin-top:22px;">
+
+                <!-- METAMASK -->
+
+                <a href="https://metamask.io/"
+                   target="_blank"
+                   style="text-decoration:none; color:white;">
+
+                    <div style="background:#0B132B; border:1px solid #1E293B; border-radius:14px; padding:22px;">
+
+                        <div style="display:flex; align-items:center; gap:18px;">
+
+                            <img
+                                src="https://upload.wikimedia.org/wikipedia/commons/3/36/MetaMask_Fox.svg"
+                                style="width:55px; height:55px; object-fit:contain;">
+
+                            <div>
+                                <h3>MetaMask</h3>
+
+                                <p style="color:#94A3B8; margin-top:5px;">
+                                    Wallet Web3 para Ethereum y EVM.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </a>
+
+                <!-- TRUST -->
+
+                <a href="https://trustwallet.com/"
+                   target="_blank"
+                   style="text-decoration:none; color:white;">
+
+                    <div style="background:#0B132B; border:1px solid #1E293B; border-radius:14px; padding:22px;">
+
+                        <div style="display:flex; align-items:center; gap:18px;">
+
+                            <img
+                                src="https://trustwallet.com/assets/images/media/assets/TWT.png"
+                                style="width:55px; height:55px; object-fit:contain;">
+
+                            <div>
+                                <h3>Trust Wallet</h3>
+
+                                <p style="color:#94A3B8; margin-top:5px;">
+                                    Billetera móvil multicadena.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </a>
+
+                <!-- PHANTOM -->
+
+                <a href="https://phantom.app/"
+                   target="_blank"
+                   style="text-decoration:none; color:white;">
+
+                    <div style="background:#0B132B; border:1px solid #1E293B; border-radius:14px; padding:22px;">
+
+                        <div style="display:flex; align-items:center; gap:18px;">
+
+                            <img
+                                src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/phantom.svg"
+                                style="width:55px; height:55px; object-fit:contain; filter: invert(68%) sepia(62%) saturate(433%) hue-rotate(229deg);">
+
+                            <div>
+                                <h3>Phantom</h3>
+
+                                <p style="color:#94A3B8; margin-top:5px;">
+                                    Wallet enfocada en Solana.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </a>
+
+                <!-- LEDGER -->
+
+                <a href="https://www.ledger.com/"
+                   target="_blank"
+                   style="text-decoration:none; color:white;">
+
+                    <div style="background:#0B132B; border:1px solid #1E293B; border-radius:14px; padding:22px;">
+
+                        <div style="display:flex; align-items:center; gap:18px;">
+
+                            <img
+                                src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/ledger.svg"
+                                style="width:55px; height:55px; object-fit:contain; filter: invert(100%);">
+
+                            <div>
+                                <h3>Ledger</h3>
+
+                                <p style="color:#94A3B8; margin-top:5px;">
+                                    Almacenamiento físico y cold wallet.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- TABLA -->
+
+        <div class="card">
+
+            <h3>Estado de integración API</h3>
+
+            <table style="width:100%; margin-top:15px; border-collapse:collapse; color:#E2E8F0;">
+
+                <thead>
+
+                    <tr style="background:#0B132B;">
+                        <th style="padding:12px; text-align:left;">Exchange</th>
+                        <th style="padding:12px; text-align:left;">Estado</th>
+                        <th style="padding:12px; text-align:left;">Última sincronización</th>
+                        <th style="padding:12px; text-align:left;">Datos importados</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td style="padding:12px;">Binance</td>
+                        <td style="padding:12px;">Conectado</td>
+                        <td style="padding:12px;">Hoy</td>
+                        <td style="padding:12px;">Órdenes y balances</td>
+                    </tr>
+
+                    <tr>
+                        <td style="padding:12px;">Coinbase</td>
+                        <td style="padding:12px;">Pendiente</td>
+                        <td style="padding:12px;">No sincronizado</td>
+                        <td style="padding:12px;">Validación API</td>
+                    </tr>
+
+                    <tr>
+                        <td style="padding:12px;">Kraken</td>
+                        <td style="padding:12px;">Activo</td>
+                        <td style="padding:12px;">24 horas</td>
+                        <td style="padding:12px;">Trades y comisiones</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <!-- SEGURIDAD -->
+
+        <div class="card">
+
+            <h3>Seguridad de la conexión</h3>
+
+            <p style="font-size:16px; margin-top:8px; color:#94A3B8; line-height:1.7;">
+
+                Las conexiones API deben configurarse bajo permisos de solo lectura, evitando autorización para retiros o movimientos de fondos.
+
+                Esta práctica permite consultar información operativa sin comprometer los activos del usuario, manteniendo un entorno más seguro para conciliación contable, análisis tributario y soporte documental.
+
+            </p>
+
+        </div>
+
+        <!-- IMAGEN -->
+
+        <div class="image-container">
+
+            <img src="https://images.unsplash.com/photo-1642104704074-907c0698cbd9?q=80&w=1200&auto=format&fit=crop"
+                 alt="API de Exchanges Cripto">
+
+        </div>
+
+    </div>
+
+</body>
+</html>

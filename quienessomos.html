@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zero Blanqueo - Quiénes Somos y Sustentación Legal</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* ESTILOS ESPECÍFICOS HEREDADOS DEL DASHBOARD */
+        .dashboard-intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px; }
+        .info-box { background: var(--bg-card); border: 1px solid var(--border-color); padding: 30px; border-radius: 12px; }
+        .info-box h3 { color: var(--text-accent); font-size: 20px; margin-bottom: 12px; font-weight: 700; }
+        .info-box p { color: #E2E8F0; font-size: 16px; line-height: 1.6; }
+        
+        /* CABECERA DE NAVEGACIÓN CORPORATIVA SUPERIOR */
+        .top-navbar { display: flex; justify-content: space-between; align-items: center; background: #070B19; padding: 15px 30px; border-bottom: 1px solid var(--border-color); width: 100%; position: sticky; top: 0; z-index: 100; }
+        .top-logo { font-size: 22px; font-weight: 800; color: var(--text-accent); text-decoration: none; }
+        .top-menu { display: flex; gap: 20px; }
+        .top-menu-btn { color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600; padding: 8px 16px; border-radius: 6px; background: rgba(0, 168, 204, 0.1); border: 1px solid rgba(0, 168, 204, 0.3); transition: all 0.2s; }
+        .top-menu-btn:hover, .top-menu-btn.active { background: var(--text-accent); color: #000000; font-weight: 700; }
+
+        /* SECCIÓN FEED INFERIOR COMPLETA */
+        .feed-section { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; padding: 35px; margin-top: 30px; }
+        .feed-section h3 { color: var(--text-accent); font-size: 22px; margin-bottom: 25px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px; }
+        .feed-container { display: flex; flex-direction: column; gap: 20px; }
+        .feed-item { background: var(--bg-main); border-left: 6px solid var(--text-accent); padding: 25px; border-radius: 0 10px 10px 0; display: flex; flex-direction: column; gap: 12px; }
+        .feed-item-header { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+        .feed-text { font-size: 15px; color: #E2E8F0; line-height: 1.6; }
+        .feed-text strong { color: var(--text-accent); font-size: 16px; display: block; margin-bottom: 6px; }
+        .feed-status { background: #000000; color: #FFFFFF; font-size: 12px; font-weight: bold; padding: 6px 12px; border-radius: 4px; border: 1px solid var(--border-color); text-transform: uppercase; white-space: nowrap; }
+
+        /* CONTENEDORES DE IMÁGENES AUTOMÁTICOS DE RENDIMIENTO REAL */
+        .image-container-adjusted { width: 100%; height: auto; min-height: 200px; background: #0B132B; border: 2px dashed var(--text-accent); border-radius: 10px; margin: 15px 0; overflow: hidden; display: block; }
+        .image-container-adjusted img { width: 100%; height: auto; display: block; object-fit: cover; }
+
+        /* ENLACES LEGALES INTERNOS */
+        .legal-link { color: var(--text-accent); font-weight: bold; text-decoration: underline; transition: color 0.2s; }
+        .legal-link:hover { color: #FFFFFF; }
+
+        /* CONTENEDOR DE REDES SOCIALES MULTIPÁGINA */
+        .social-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-top: 15px; }
+        .social-card { background: #070B19; border: 1px solid var(--border-color); padding: 15px; border-radius: 8px; text-align: center; text-decoration: none; color: #FFFFFF; font-weight: 600; display: block; transition: all 0.2s; }
+        .social-card:hover { border-color: var(--text-accent); background: rgba(0, 168, 204, 0.05); color: var(--text-accent); }
+
+        /* PIE DE PÁGINA */
+        .footer-corporate { background: #070B19; border-top: 1px solid var(--border-color); padding: 30px; margin-top: 50px; text-align: center; font-size: 13px; color: #64748B; line-height: 1.6; }
+        .footer-corporate strong { color: var(--text-accent); }
+
+        /* BOTÓN HAMBURGUESA INTEGRADO */
+        .hamburger-btn { background: var(--bg-card); border: 1px solid var(--border-color); color: var(--text-accent); font-size: 20px; padding: 8px 12px; border-radius: 6px; cursor: pointer; margin-right: 15px; display: flex; align-items: center; justify-content: center; }
+        .hamburger-btn:hover { background: var(--border-color); }
+
+        /* MAQUETACIÓN ESTRUCTURAL */
+        body { display: block; overflow-x: hidden; }
+        .app-layout { display: flex; height: calc(100vh - 69px); overflow: hidden; }
+        body.sidebar-hidden .sidebar { display: none !important; }
+    </style>
+</head>
+<body>
+
+    <!-- MENÚ CORPORATIVO SUPERIOR -->
+    <header class="top-navbar">
+        <a href="dashboard.html" class="top-logo">Zero Blanqueo</a>
+        <nav class="top-menu">
+            <a href="QuienesSomos.html" class="top-menu-btn active">¿Quiénes Somos?</a>
+            <a href="QuienesSomos.html" class="top-menu-btn">Nuestra Trayectoria</a>
+            <a href="QuienesSomos.html" class="top-menu-btn">¿Por qué nos necesitas?</a>
+            <a href="QuienesSomos.html" class="top-menu-btn">Contáctanos</a>
+        </nav>
+    </header>
+
+    <div class="app-layout">
+        <!-- MENÚ LATERAL INTERACTIVO -->
+        <div class="sidebar" id="sidebarMenu">
+            <div>
+                <h1 onclick="window.location.href='dashboard.html'">Zeroblanqueo</h1>
+                <div class="tagline">"Amigos del ecosistema cripto y las leyes."</div>
+                <nav class="nav-links">
+                    <a href="dashboard.html" class="nav-link-btn">📊 Dashboard General</a>
+                    <a href="vista1.html" class="nav-link-btn">🔗 Conciliación Wallet</a>
+                    <a href="vista2.html" class="nav-link-btn">🏦 API de Exchanges</a>
+                    <a href="vista3.html" class="nav-link-btn">📈 Análisis de PnL</a>
+                    <a href="vista4.html" class="nav-link-btn">📄 Reporte DIAN 210</a>
+                    <a href="vista5.html" class="nav-link-btn">🛡️ Auditoría Stellar</a>
+                </nav>
+            </div>
+        </div>
+
+        <!-- ÁREA DE CONTENIDO PRINCIPAL MODULAR -->
+        <div class="main-content">
+            
+            <div class="header">
+                <div style="display: flex; align-items: center;">
+                    <button class="hamburger-btn" onclick="toggleSidebar()">☰</button>
+                    <div>
+                        <h2>Sustentación Institucional y Legal</h2>
+                        <p>Documentación técnica, trayectoria y canales de comunicación abiertos</p>
+                    </div>
+                </div>
+                <div class="badge">● CONTROL COMPLIANCE</div>
+            </div>
+
+            <!-- BLOQUES DE INTRODUCCIÓN CORPORATIVA -->
+            <div class="dashboard-intro-grid">
+                <div class="info-box">
+                    <h3>¿Quiénes Somos?</h3>
+                    <p>Somos una legaltech colombiana integrada por desarrolladores de software e ingenieros contables. Creamos herramientas criptográficas destinadas a mitigar riesgos impositivos derivados del uso de redes descentralizadas y exchanges internacionales.</p>
+                </div>
+                <div class="info-box">
+                    <h3>Nuestra Trayectoria</h3>
+                    <p>Diseñamos motores automatizados de reconciliación contable. Nuestra infraestructura permite procesar libros de órdenes de alta frecuencia para actuar eficientemente ante el ecosistema legal del país.</p>
+                </div>
+            </div>
+
+            <!-- CORRECCIÓN DE IMAGEN 1: ENLACE PÚBLICO LIBRE DE BLOQUEO -->
+            <div class="image-container-adjusted">
+                <img src="https://zyght.com/wp-content/uploads/2025/04/Cumplimiento-Normativo-Simplificado-con-la-Gestion-de-Requisitos-Legales-de-ZYGHT-1024x576.webp" alt="Cumplimiento Normativo Corporativo Real">
+            </div>
+
+            <!-- SECCIÓN COMPLETA: SUSTENTACIÓN CRÍTICA Y CANALES DE INFRAESTRUCTURA -->
+            <div class="feed-section">
+                <h3>Sustentación Crítica de Negocio</h3>
+                <div class="feed-container">
+                    
+            <div class="feed-item" style="border-left-color: #8AC926;">
+                <div class="feed-item-header">
+                    <div class="feed-text" style="width: 100%;">
+
+                        <strong style="color: #8AC926;">Cumplimiento y Protocolos AML (Anti-Money Laundering)</strong>
+
+                        Como parte integral de nuestra suite corporativa, ZeroBlanqueo despliega mecanismos avanzados de prevención del lavado de activos (AML) orientados al análisis, clasificación y trazabilidad de operaciones relacionadas con activos digitales y ecosistemas blockchain. Nuestra infraestructura tecnológica permite analizar la procedencia de los fondos mediante metadatos públicos registrados de forma permanente en redes descentralizadas, identificando patrones transaccionales potencialmente asociados a actividades ilícitas, mixers sancionados, wallets de alto riesgo, esquemas de ocultamiento patrimonial y movimientos catalogados dentro de matrices internacionales de riesgo financiero.
+
+                        <br><br>
+
+                        A través de procesos automatizados de conciliación y monitoreo, el sistema evalúa relaciones entre wallets, historial transaccional, rutas de transferencia y comportamiento operativo dentro de exchanges centralizados y descentralizados. Esto permite detectar operaciones con exposición potencial a actividades vinculadas con lavado de activos, financiación ilícita, evasión fiscal o movimientos incompatibles con parámetros razonables de transparencia financiera.
+
+                        <br><br>
+
+                        Nuestro enfoque busca fortalecer la capacidad del contribuyente para demostrar trazabilidad patrimonial y debida diligencia frente a sus operaciones digitales. Antes de estructurar reportes fiscales o consolidar información destinada a obligaciones tributarias, la plataforma genera filtros preventivos que ayudan a identificar movimientos sensibles o inconsistencias documentales que puedan representar riesgos regulatorios futuros.
+
+                        <br><br>
+
+                        Adicionalmente, el crecimiento de estándares internacionales relacionados con compliance financiero, intercambio de información y supervisión tecnológica hace cada vez más relevante la implementación de mecanismos AML dentro del ecosistema cripto. Muchos exchanges globales ya operan bajo políticas KYC y monitoreo transaccional avanzado, integrándose progresivamente a marcos regulatorios y requerimientos de cooperación internacional.
+
+                        <br><br>
+
+                        En este contexto, ZeroBlanqueo no solo busca organizar información fiscal, sino también proporcionar herramientas que permitan operar bajo principios de transparencia, trazabilidad y buena fe comercial. Esto fortalece la posición jurídica y documental del contribuyente ante eventuales procesos de revisión tributaria, auditorías financieras o requerimientos relacionados con el origen y comportamiento de activos digitales.
+
+                        <!-- IMAGEN AML -->
+                        <div class="image-container-adjusted">
+                            <img src="https://financialcrimeacademy.org/wp-content/uploads/2023/08/1-45-1024x576.jpg" alt="Estrategia de Seguridad y Datos AML">
+                        </div>
+
+                    </div>
+
+        <div class="feed-status" style="border-color: #8AC926; color: #8AC926;">
+            AML SECURITY
+        </div>
+    </div>
+</div>
+
+                    <!-- POR QUÉ NOS NECESITAS RECALCADO -->
+                    <div class="feed-item" style="border-left-color: #EF4444;">
+                                            <!-- POR QUÉ NOS NECESITAS RECALCADO -->
+                    <div class="feed-item" style="border-left-color: #EF4444;">
+                        <div class="feed-item-header">
+                            <div class="feed-text">
+                                <strong style="color: #EF4444;">¿Por qué nos necesitas?</strong>
+                                Si operas con criptomonedas, exchanges, wallets, stablecoins o activos digitales, necesitas ordenar tu información antes de declarar. Muchas personas tienen movimientos dispersos, compras, ventas, transferencias entre billeteras y ganancias difíciles de justificar. Zero Blanqueo ayuda a organizar esa trazabilidad para que puedas sustentar tus operaciones de forma clara, técnica y responsable ante obligaciones tributarias.
+                            </div>
+                            <div class="feed-status" style="border-color: #EF4444; color: #EF4444;">RIESGO FISCAL</div>
+                        </div>
+                    </div>
+
+                    <!-- CONTACTO Y REDES -->
+                    <div class="feed-item" style="border-left-color: #00A8CC;">
+                        <div class="feed-item-header">
+                            <div class="feed-text" style="width: 100%;">
+                                <strong>Contáctanos</strong>
+                                Puedes comunicarte con nuestro equipo a través de nuestros canales digitales para recibir orientación sobre conciliación cripto, soporte documental, reportes fiscales y análisis de operaciones.
+
+                                <!-- FONT AWESOME -->
+                                <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+                                <style>
+                                    .social-card i{
+                                        font-size: 28px;
+                                        color: var(--text-accent);
+                                        margin-bottom: 10px;
+                                    }
+                                </style>
+
+                                <div class="social-grid">
+
+                                    <a href="https://www.facebook.com/" target="_blank" class="social-card">
+                                        <i class="fab fa-facebook-f"></i><br>
+                                        Facebook
+                                    </a>
+
+                                    <a href="https://www.instagram.com/" target="_blank" class="social-card">
+                                        <i class="fab fa-instagram"></i><br>
+                                        Instagram
+                                    </a>
+
+                                    <a href="https://www.linkedin.com/" target="_blank" class="social-card">
+                                        <i class="fab fa-linkedin-in"></i><br>
+                                        LinkedIn
+                                    </a>
+
+                                    <a href="https://www.tiktok.com/" target="_blank" class="social-card">
+                                        <i class="fab fa-tiktok"></i><br>
+                                        TikTok
+                                    </a>
+
+                                    <a href="https://www.youtube.com/" target="_blank" class="social-card">
+                                        <i class="fab fa-youtube"></i><br>
+                                        YouTube
+                                    </a>
+
+                                    <a href="https://wa.me/573000000000" target="_blank" class="social-card">
+                                        <i class="fab fa-whatsapp"></i><br>
+                                        WhatsApp
+                                    </a>
+
+                                </div>
+                            </div>
+
+                            <div class="feed-status">CONTACTO</div>
+                        </div>
+                    </div>
+
+                    <!-- IMPORTANCIA DIAN -->
+                    <div class="feed-item" style="border-left-color: #F59E0B;">
+                        <div class="feed-item-header">
+                            <div class="feed-text">
+
+                                <strong style="color: #F59E0B;">Importancia de declarar correctamente ante la DIAN</strong>
+
+                                Declarar correctamente las operaciones relacionadas con criptomonedas y activos digitales ya no es únicamente una recomendación financiera: actualmente representa una necesidad tributaria, patrimonial y jurídica para cualquier persona que interactúe con exchanges, wallets, stablecoins, plataformas DeFi o mercados descentralizados.
+
+                                <br><br>
+
+                                Aunque las redes blockchain operan bajo esquemas descentralizados y pseudónimos, los movimientos económicos generados dentro de estas infraestructuras pueden constituir hechos económicamente relevantes ante la administración tributaria colombiana. Compras, ventas, conversiones, rendimientos, staking, trading, minería, transferencias internacionales y aumentos patrimoniales derivados de activos digitales pueden generar obligaciones fiscales susceptibles de revisión por parte de la DIAN.
+
+                                <br><br>
+
+                                La ausencia de soportes técnicos, conciliaciones contables o trazabilidad documental puede derivar en inconsistencias patrimoniales, diferencias entre ingresos reportados y movimientos bancarios, requerimientos especiales, procesos de fiscalización, sanciones económicas, intereses moratorios e incluso investigaciones por omisión de activos o inexactitud tributaria.
+
+                                <br><br>
+
+                                En Colombia, la DIAN posee facultades legales para realizar cruces de información financiera, análisis patrimonial, verificación de ingresos y revisión de movimientos bancarios nacionales e internacionales. El crecimiento del ecosistema digital ha llevado a múltiples administraciones tributarias alrededor del mundo a fortalecer mecanismos de supervisión tecnológica sobre operaciones relacionadas con activos virtuales.
+
+                                <br><br>
+
+                                Adicionalmente, muchos exchanges centralizados ya implementan protocolos KYC (Know Your Customer) y AML (Anti-Money Laundering), permitiendo asociar operaciones digitales con identidades reales bajo requerimientos regulatorios. Esto significa que las operaciones realizadas en plataformas centralizadas pueden eventualmente ser objeto de requerimientos de información dentro de procesos de cooperación internacional y cumplimiento normativo.
+
+                                <br><br>
+
+                                No declarar correctamente activos digitales puede generar consecuencias como sanciones por inexactitud, sanciones por omisión de activos, liquidaciones oficiales, intereses moratorios, bloqueos preventivos, reportes financieros negativos y procesos administrativos tributarios complejos que pueden impactar directamente el patrimonio del contribuyente.
+
+                                <br><br>
+
+                                Por ello, mantener una trazabilidad clara, organizada y verificable de las operaciones cripto permite demostrar transparencia financiera, buena fe comercial y cumplimiento normativo ante eventuales procesos de auditoría o verificación tributaria. Zero Blanqueo busca precisamente facilitar este proceso mediante herramientas de conciliación, análisis patrimonial y estructuración documental orientadas al cumplimiento responsable dentro del marco legal colombiano.
+
+                            </div>
+
+                            <div class="feed-status" style="border-color: #F59E0B; color: #F59E0B;">DIAN</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <footer class="footer-corporate">
+                <strong>Zero Blanqueo</strong><br>
+                Plataforma académica y demostrativa para organización, trazabilidad y análisis fiscal de operaciones con activos digitales.
+            </footer>
+
+        </div>
+    </div>
+
+    <script>
+        function toggleSidebar() {
+            document.body.classList.toggle("sidebar-hidden");
+        }
+    </script>
+
+</body>
+</html>
